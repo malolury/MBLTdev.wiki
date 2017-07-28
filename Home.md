@@ -1,3 +1,3 @@
 Требования к разработке
 
-*[Speaker](Speaker)
+* [Speaker](Speaker)
